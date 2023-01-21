@@ -1,3 +1,4 @@
+* [Home Page [EN]](https://github.com/TommS2/samp-node-streamer/wiki)
 * [Classes](https://github.com/TommS2/samp-node-streamer/wiki/Classes)
     - [DynamicObject](https://github.com/TommS2/samp-node-streamer/wiki/DynamicObject)
         - [Creation](https://github.com/TommS2/samp-node-streamer/wiki/DynamicObject#creation)
