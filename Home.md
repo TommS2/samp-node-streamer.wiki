@@ -11,4 +11,4 @@ You can see the installation instructions on the main page of the repository.
 All the credits to:
 * [Southclaws/sampctl](https://github.com/Southclaws/sampctl)
 * [AmyrAhmady/samp-node](https://github.com/AmyrAhmady/samp-node)
-* [samp-incognito/samp-streamer](https://github.com/samp-incognito/samp-streamer)
+* [samp-incognito/samp-streamer-plugin](https://github.com/samp-incognito/samp-streamer-plugin)
