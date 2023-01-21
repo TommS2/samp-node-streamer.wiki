@@ -1,1 +1,1 @@
-# samp-node-streamer classes.
+# DynamicObject
