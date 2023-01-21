@@ -1,4 +1,4 @@
-# **DynamicObject**
+# **[DynamicObject](https://github.com/TommS2/samp-node-streamer/wiki/Classes#dynamicobject)**
 
 ## Creation
 ### Parameters
