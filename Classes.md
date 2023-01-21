@@ -1,4 +1,4 @@
-# DynamicObject
+# **DynamicObject**
 
 ## Creation
 ### Parameters
